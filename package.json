@@ -1,10 +1,10 @@
 {
-  "name": "create-simple-html-template",
-  "version": "1.0.0",
+  "name": "@kapil_mardi/create-html-template",
+  "version": "1.0.1",
   "description": "",
   "main": "index.js",
   "bin": {
-    "create-simple-html-template": "./bin/index.js"
+    "create-html-template": "./bin/index.js"
   },
   "repository": {
     "type": "git",
