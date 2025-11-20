@@ -1,0 +1,16 @@
+{
+  "name": "create-simple-html-template",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "bin": {
+    "create-simple-html-template": "./bin/index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com-kapil-mardi:kapil-mardi/html_template.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
